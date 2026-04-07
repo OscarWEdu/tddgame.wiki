@@ -61,7 +61,7 @@ Example:
 
 ---
 
-### 7. Army Impact
+### 7. Army Impact(Nice to have)
 
 Example mapping:
 * Small difference → 1 army lost
