@@ -22,6 +22,9 @@ The objective of the game is to eliminate all other players by conquering all te
 
 #### Missions
 * Each player gets their own random mission at the very beginning.
+* Example:
+* * Eliminate Blue player
+* * Concur North America and Africa
 
 #### Territories
 * The map is divided into connected territories
@@ -44,7 +47,7 @@ The objective of the game is to eliminate all other players by conquering all te
 * * Attacking
 * * Movement (fortification)
 * Example:
-* * Alaska ↔ Kamchatka (connected across ocean)
+* * Alaska <-> Kamchatka (connected across ocean)
 
 #### Continents
 Territories are grouped into continents
@@ -149,5 +152,5 @@ A player may attack zero or more times during their turn.
 ---
 
 ### 11. Victory Condition
-* The game ends when any of the players completes their mission
+* The game ends when any of the players completes their mission, or when one player controls all territories
 * That player is the winner
