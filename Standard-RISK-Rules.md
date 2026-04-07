@@ -26,6 +26,22 @@ The objective of the game is to eliminate all other players by conquering all te
 * * Has exactly one owner
 * * Contains a number of armies (≥1)
 * * Is connected to specific neighboring territories
+#### Adjacency
+* Adjacency defines valid movement and attacks
+* Two territories are adjacent if they are directly connected on the map
+
+#### Types of Connections
+* Connections may be:
+* * Land connections (shared borders)
+* * Sea connections (across water)
+
+#### 👉 Important:
+* There is no gameplay difference between land and sea connections
+* Both are treated identically for:
+* * Attacking
+* * Movement (fortification)
+* Example:
+* * Alaska ↔ Kamchatka (connected across ocean)
 
 #### Continents
 Territories are grouped into continents
