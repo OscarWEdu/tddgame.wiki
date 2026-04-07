@@ -107,7 +107,7 @@ A player may attack zero or more times during their turn.
 
 ---
 
-### 7. Card System
+### 7. Card System (deprecated)
 
 #### Gaining Cards
 * If a player captures at least one territory during their turn:
