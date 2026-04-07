@@ -1,2 +1,1 @@
-> Created by developers who thought: “How hard can world domination be?”
-> Turns out… very.
+Inspired by Risk — the board game that turns allies into enemies and friends into “former friends”.
