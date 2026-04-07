@@ -22,6 +22,7 @@ The objective of the game is to eliminate all other players by conquering all te
 
 #### Missions
 * Each player gets their own random mission at the very beginning.
+* The mission is a condition for the player's victory
 * Example:
 * * Eliminate Blue player
 * * Concur North America and Africa
