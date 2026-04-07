@@ -1,1 +1,1 @@
-Inspired by Risk — the board game that turns allies into enemies and friends into “former friends”.
+Inspired by Risk — the board game that turns allies into enemies and friends into “former friends”
