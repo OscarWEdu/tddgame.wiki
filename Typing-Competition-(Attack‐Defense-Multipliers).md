@@ -94,18 +94,7 @@ Example mapping:
 
 ---
 
-### 11. Game Modes (Optional)
-
-Real-Time Mode
-* Both players type simultaneously
-
-Turn-Based Mode
-* Players type one after another
-* Results compared after both complete
-
-⸻
-
-### 12. Victory Impact
+### 11. Victory Impact
 * Winning a typing battle:
 * * Removes defender armies
 * * May result in territory capture
