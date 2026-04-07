@@ -20,6 +20,9 @@ The objective of the game is to eliminate all other players by conquering all te
 * * A pool of armies
 * * A set of cards
 
+#### Missions
+* Each player gets their own random mission at the very beginning.
+
 #### Territories
 * The map is divided into connected territories
 * Each territory:
@@ -139,6 +142,10 @@ A player may attack zero or more times during their turn.
 
 ---
 
-### 10. Victory Condition
-* The game ends when one player controls all territories
+### 10. Missions
+
+////
+
+### 11. Victory Condition
+* The game ends when any of the players completes their mission
 * That player is the winner
