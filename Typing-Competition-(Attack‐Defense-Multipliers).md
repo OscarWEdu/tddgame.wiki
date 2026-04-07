@@ -43,10 +43,10 @@ A typing battle is initiated when:
 Each player receives a score based on performance:
 
 #### Base Formula
-* Score = f(speed, mistake)
+* Score = f(speed, mistakes)
 
 Example: 
-```score = WPM - mistake```
+```score = WPM - mistakes```
 #### Rules
 * Accuracy directly impacts final score (penalizes mistakes)
 * Low accuracy significantly reduces effectiveness
