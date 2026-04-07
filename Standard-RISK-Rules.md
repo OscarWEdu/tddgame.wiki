@@ -18,7 +18,8 @@ The objective of the game is to eliminate all other players by conquering all te
 * Each player controls:
 * * A set of territories
 * * A pool of armies
-* * A set of cards
+* * A set of cards(depricated)
+* * Gold system(need to be implemented)
 
 #### Missions
 * Each player gets their own random mission at the very beginning.
