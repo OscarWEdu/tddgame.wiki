@@ -146,6 +146,8 @@ A player may attack zero or more times during their turn.
 
 ////
 
+---
+
 ### 11. Victory Condition
 * The game ends when any of the players completes their mission
 * That player is the winner
