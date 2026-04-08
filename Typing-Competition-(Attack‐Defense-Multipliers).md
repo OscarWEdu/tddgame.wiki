@@ -65,7 +65,7 @@ Example:
 
 Example mapping:
 * Small difference → 1 army lost (Attacker/Defender)
-* Large difference → 3 armies lost (Attack) / 2 armies lost (Defender)
+* Large difference → 3 armies lost (Attacker) / 2 armies lost (Defender)
 
 ---
 
@@ -96,11 +96,11 @@ Example mapping:
 * * Winning a typing battle:
 * * * Removes losers troops
 * * * May result in territory capture
-* * Losing:
-* * * your lose troop
+* * Losing a typing battle:
+* * * the attacker loses troop based on "Army Impact"
 
 #### Defend:
 * * Winning a typing battle:
 * * * Removes losers troops
-* * Losing:
-* * * your lose troop
+* * Losing a typing battle:
+* * * the defender loses troop based on "Army Impact"
