@@ -92,14 +92,14 @@ Example mapping:
 ---
 
 ### 11. Victory Impact
-* Attack:
+#### Attack:
 * * Winning a typing battle:
 * * * Removes losers troops
 * * * May result in territory capture
 * * Losing:
 * * * your lose troop
 
-* Defend:
+#### Defend:
 * * Winning a typing battle:
 * * * Removes losers troops
 * * Losing:
