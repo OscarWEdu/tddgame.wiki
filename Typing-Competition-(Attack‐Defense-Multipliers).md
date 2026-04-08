@@ -46,7 +46,7 @@ Each player receives a score based on performance:
 * Score = f(speed, mistakes)
 
 Example: 
-```score = WPM - mistakes```
+```score = WPM - mistakes * PenaltyConstant```
 #### Rules
 * Accuracy directly impacts final score (penalizes mistakes)
 * Low accuracy significantly reduces effectiveness
@@ -64,9 +64,8 @@ Example:
 ### 7. Army Impact(Nice to have)
 
 Example mapping:
-* Small difference → 1 army lost
-* Medium difference → 2 armies lost
-* Large difference → 3 armies lost
+* Small difference → 1 army lost (Attacker/Defender)
+* Large difference → 3 armies lost (Attack) / 2 armies lost (Defender)
 
 ---
 
@@ -82,21 +81,19 @@ Example mapping:
 ### 9. Constraints
 * Players must complete the typing challenge within a time limit
 * Incomplete input results in:
-* * Reduced score
-* * Or automatic loss (configurable)
+* * automatic loss
 
 ---
 
 ### 10. Fairness Rules
 * Both players receive identical text
-* Text difficulty is normalized
-* External assistance should be prevented (if competitive mode)
+* External assistance should be prevented
 
 ---
 
 ### 11. Victory Impact
 * Winning a typing battle:
-* * Removes defender armies
+* * Removes losers armies
 * * May result in territory capture
 * Losing:
-* * Attacker loses armies
+* * Attacker your own armies
